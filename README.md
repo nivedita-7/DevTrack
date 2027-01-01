@@ -13,3 +13,13 @@ A personal developer productivity tracker.
 - Python
 - Git
 - GitHub
+
+## Project Status
+
+Currently under development.
+
+## Upcoming Features
+
+- Task creation and deletion.
+- Task completion tracking.
+- Daily learning progress tracking.
